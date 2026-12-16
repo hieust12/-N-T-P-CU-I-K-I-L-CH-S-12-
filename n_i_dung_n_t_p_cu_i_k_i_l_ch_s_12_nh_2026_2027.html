@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NỘI DUNG ÔN TẬP CUỐI KÌ I, LỊCH SỬ 12 NH: 2026 - 2027</title>
+    <style>
+        /* CSS thuần tự chứa 100% không dùng CDN ngoài để chạy offline hoàn hảo */
+        :root {
+            --primary: #1d4ed8;
+            --primary-hover: #1e40af;
+            --primary-light: #eff6ff;
+            --indigo: #3730a3;
+            --indigo-dark: #1e1b4b;
+            --indigo-light: #eef2ff;
+            --success: #15803d;
+            --success-bg: #dcfce7;
+            --success-border: #22c55e;
+            --danger: #b91c1c;
+            --danger-bg: #fee2e2;
+            --danger-border: #ef4444;
+            --warning: #b45309;
+            --warning-bg: #fef3c7;
+            --warning-border: #f59e0b;
+            --bg-body: #f1f5f9;
+            --bg-card: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-color: #e2e8f0;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.58;
+            padding-bottom: 84px;
+        }
+
+        /* Header */
+        .app-header {
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 12px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .exam-badges {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .badge-org {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .badge-blue {
+            background: var(--primary);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 5px;
+            letter-spacing: 0.4px;
+        }
+
+        .exam-title {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: var(--text-main);
+        }
+
+        .exam-subtitle {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .header-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Mode Switcher */
+        .mode-switch {
+            display: inline-flex;
+            background: #f1f5f9;
+            padding: 4px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .mode-btn {
+            border: none;
+            background: transparent;
+            padding: 6px 12px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--text-muted);
+            border-radius: 7px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .mode-btn.active {
+            background: #ffffff;
+            color: var(--primary);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Timer */
+        .timer-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            padding: 6px 12px;
+            border-radius: var(--radius-md);
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .timer-box.urgent {
+            background: var(--danger-bg);
+            border-color: var(--danger-border);
+            color: var(--danger);
+        }
+
+        .icon-btn {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+        }
+
+        .icon-btn:hover {
+            background: #e2e8f0;
+            color: var(--text-main);
+        }
+
+        /* Download Button */
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #059669;
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+            border-radius: var(--radius-md);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+            box-shadow: 0 1px 2px rgba(5, 150, 105, 0.2);
+        }
+
+        .btn-download:hover {
+            background: #047857;
+        }
+
+        /* Main Layout */
+        .main-container {
+            max-width: 1240px;
+            margin: 24px auto 0;
+            padding: 0 16px;
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 24px;
+            align-items: start;
+        }
+
+        @media (max-width: 960px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+            .exam-title {
+                font-size: 14px;
+            }
+        }
+
+        /* Result Banner */
+        .result-banner {
+            background: var(--bg-card);
+            border: 2px solid var(--primary);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .result-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .score-box {
+            background: var(--primary-light);
+            border: 1px solid #bfdbfe;
+            border-radius: 12px;
+            padding: 12px 24px;
+            text-align: center;
+        }
+
+        .score-box .label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+        }
+
+        .score-box .value {
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--primary);
+        }
+
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .stat-card {
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 12px 14px;
+        }
+
+        .stat-card .stat-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .stat-card .stat-val {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-top: 2px;
+            display: block;
+        }
+
+        /* Sections */
+        .section-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            margin-bottom: 24px;
+        }
+
+        .section-header-p1 {
+            background: #0f172a;
+            color: #fff;
+            padding: 16px 20px;
+        }
+
+        .section-header-p2 {
+            background: var(--indigo-dark);
+            color: #fff;
+            padding: 16px 20px;
+        }
+
+        .section-header-p1 h2, .section-header-p2 h2 {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .section-header-p1 p, .section-header-p2 p {
+            font-size: 13px;
+            color: #cbd5e1;
+            margin-top: 4px;
+        }
+
+        .question-item {
+            padding: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .question-item:last-child {
+            border-bottom: none;
+        }
+
+        .q-title-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .q-badge {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 6px;
+            white-space: nowrap;
+            margin-top: 2px;
+        }
+
+        .q-badge-p2 {
+            background: var(--indigo-light);
+            color: var(--indigo);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .q-text {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .q-quote {
+            background: #f8fafc;
+            border-left: 3px solid #64748b;
+            padding: 10px 14px;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            font-weight: 500;
+            font-size: 14px;
+            color: #334155;
+            margin-bottom: 8px;
+        }
+
+        /* Part 1 Options */
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .option-label {
+            display: block;
+            padding: 11px 15px;
+            border: 1.5px solid var(--border-color);
+            border-radius: var(--radius-md);
+            font-size: 14.5px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            background: #fff;
+        }
+
+        .option-label:hover {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+        }
+
+        .option-input:checked + .option-label {
+            background: var(--primary-light);
+            border-color: var(--primary);
+            color: var(--primary-hover);
+            font-weight: 600;
+        }
+
+        .option-label.correct-ans {
+            background: var(--success-bg) !important;
+            border-color: var(--success-border) !important;
+            color: var(--success) !important;
+            font-weight: 600 !important;
+        }
+
+        .option-label.wrong-ans {
+            background: var(--danger-bg) !important;
+            border-color: var(--danger-border) !important;
+            color: var(--danger) !important;
+            font-weight: 600 !important;
+        }
+
+        /* Part 2 Context & Statements */
+        .context-box {
+            background: #f8fafc;
+            border-left: 4px solid var(--indigo);
+            padding: 14px 16px;
+            border-radius: 0 10px 10px 0;
+            font-style: italic;
+            font-size: 14.5px;
+            color: #334155;
+            margin: 10px 0 6px;
+        }
+
+        .source-text {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-align: right;
+            margin-bottom: 14px;
+        }
+
+        .statements-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .statement-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 14px;
+            border: 1.5px solid var(--border-color);
+            border-radius: var(--radius-md);
+            background: #fff;
+        }
+
+        .statement-row.row-correct {
+            background: #f0fdf4;
+            border-color: #86efac;
+        }
+
+        .statement-row.row-wrong {
+            background: #fef2f2;
+            border-color: #fca5a5;
+        }
+
+        .statement-content {
+            flex: 1 1 300px;
+            font-size: 14px;
+        }
+
+        .tf-group {
+            display: inline-flex;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .tf-btn {
+            display: inline-block;
+            padding: 6px 14px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--text-muted);
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.15s;
+        }
+
+        input[type="radio"]:checked + .tf-btn {
+            background: var(--indigo);
+            border-color: var(--indigo);
+            color: #fff;
+        }
+
+        /* Feedback text */
+        .feedback-text {
+            margin-top: 8px;
+            font-size: 12.5px;
+            font-weight: 700;
+        }
+
+        .text-ok { color: var(--success); }
+        .text-err { color: var(--danger); }
+
+        /* Sidebar Navigator */
+        .sidebar-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            padding: 18px;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 84px;
+            max-height: calc(100vh - 104px);
+            overflow-y: auto;
+        }
+
+        .nav-grid-p1 {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 4px;
+            margin-top: 8px;
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 960px) {
+            .nav-grid-p1 {
+                grid-template-columns: repeat(8, 1fr);
+                gap: 6px;
+            }
+            .sidebar-card {
+                position: static;
+                max-height: none;
+            }
+        }
+
+        .nav-grid-p2 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 8px;
+            margin-bottom: 16px;
+        }
+
+        .nav-btn {
+            height: 28px;
+            border-radius: 6px;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--text-main);
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .nav-grid-p2 .nav-btn {
+            height: 32px;
+            font-size: 12px;
+        }
+
+        .nav-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .nav-btn.done-p1 {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #fff;
+        }
+
+        .nav-btn.partial-p2 {
+            background: #c7d2fe;
+            border-color: #818cf8;
+            color: var(--indigo-dark);
+        }
+
+        .nav-btn.done-p2 {
+            background: var(--indigo);
+            border-color: var(--indigo);
+            color: #fff;
+        }
+
+        .nav-btn.nav-correct {
+            background: #16a34a !important;
+            border-color: #16a34a !important;
+            color: #fff !important;
+        }
+
+        .nav-btn.nav-partial {
+            background: #d97706 !important;
+            border-color: #d97706 !important;
+            color: #fff !important;
+        }
+
+        .nav-btn.nav-wrong {
+            background: #dc2626 !important;
+            border-color: #dc2626 !important;
+            color: #fff !important;
+        }
+
+        .legend-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 7px;
+            font-size: 11.5px;
+            color: var(--text-muted);
+            padding-top: 12px;
+            border-top: 1px solid var(--border-color);
+            margin-bottom: 16px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dot {
+            width: 11px;
+            height: 11px;
+            border-radius: 3px;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .btn-group-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 16px;
+            border-radius: 11px;
+            font-size: 14.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: background 0.2s;
+        }
+
+        .btn-submit:hover:not(:disabled) {
+            background: var(--primary-hover);
+        }
+
+        .btn-submit:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+
+        .btn-reset-outline {
+            width: 100%;
+            background: #fff;
+            color: var(--text-main);
+            border: 1.5px solid #cbd5e1;
+            padding: 9px 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: all 0.15s;
+        }
+
+        .btn-reset-outline:hover {
+            background: #f8fafc;
+            border-color: #94a3b8;
+        }
+
+        .btn-secondary {
+            background: #1e293b;
+            color: #fff;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background: #0f172a;
+        }
+
+        /* Modal */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.55);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 999;
+        }
+
+        .modal-box {
+            background: #fff;
+            border-radius: 16px;
+            max-width: 440px;
+            width: 100%;
+            padding: 24px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+        }
+
+        .modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn-cancel {
+            background: #f1f5f9;
+            color: var(--text-muted);
+            border: none;
+            padding: 9px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Mobile Quick Jump FAB */
+        .mobile-fab {
+            display: none;
+            position: fixed;
+            bottom: 18px;
+            right: 18px;
+            background: #0f172a;
+            color: #fff;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+            z-index: 90;
+        }
+
+        @media (max-width: 960px) {
+            .mobile-fab {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+            }
+        }
+
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-inner">
+            <div>
+                <div class="exam-badges">
+                    <span class="badge-org">LỊCH SỬ LỚP 12</span>
+                    <span class="badge-blue">NH: 2026 - 2027</span>
+                </div>
+                <h1 class="exam-title">NỘI DUNG ÔN TẬP CUỐI KÌ I, LỊCH SỬ 12 NH: 2026 - 2027</h1>
+                <div class="exam-subtitle">Phần A: 50 câu Trắc nghiệm nhiều lựa chọn • Phần B: 6 câu Trắc nghiệm Đúng/Sai</div>
+            </div>
+
+            <div class="header-controls">
+                <!-- Mode Switcher -->
+                <div class="mode-switch">
+                    <button id="mode-exam-btn" class="mode-btn active" onclick="switchMode('exam')">Thi thử (50 phút)</button>
+                    <button id="mode-practice-btn" class="mode-btn" onclick="switchMode('practice')">Luyện tập (Xem ngay)</button>
+                </div>
+
+                <!-- Timer -->
+                <div id="timer-box" class="timer-box">
+                    <svg width="16" height="16" fill="none" stroke="#1d4ed8" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                    <span id="timer">50:00</span>
+                    <button id="pause-btn" class="icon-btn" onclick="togglePause()" title="Tạm dừng / Tiếp tục">
+                        <svg id="icon-pause" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                        <svg id="icon-play" class="hidden" width="16" height="16" fill="none" stroke="#059669" stroke-width="2" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    </button>
+                </div>
+
+                <!-- Download HTML Offline -->
+                <button class="btn-download" onclick="downloadQuiz()" title="Tải toàn bộ ứng dụng thành file HTML độc lập về máy làm offline">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Tải Quiz (.html)</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Custom Modal -->
+    <div id="custom-modal" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <h3 id="modal-title" style="font-size:18px;font-weight:700;">Xác nhận</h3>
+            <p id="modal-message" style="font-size:14px;color:#475569;margin-top:8px;line-height:1.55;"></p>
+            <div class="modal-actions">
+                <button class="btn-cancel" onclick="closeModal()">Hủy</button>
+                <button id="modal-confirm" class="btn-submit" style="width:auto;padding:9px 18px;font-size:13px;">Đồng ý</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Layout -->
+    <main class="main-container">
+        <!-- Left Column: Questions -->
+        <div>
+            <!-- Result Summary Banner -->
+            <div id="result-banner" class="result-banner hidden">
+                <div class="result-header">
+                    <div>
+                        <span style="background:#dbeafe;color:#1e40af;font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px;">KẾT QUẢ CHẤM ĐIỂM</span>
+                        <h2 style="font-size:21px;font-weight:800;margin-top:6px;">Tổng Kết Ôn Tập Cuối Kì I - Lịch Sử 12</h2>
+                        <p style="font-size:13px;color:#64748b;">Phần A: 0,12đ/câu (6,0đ) • Phần B: Tính điểm lũy tiến 4,0đ (Thang điểm 10)</p>
+                    </div>
+                    <div class="score-box">
+                        <span class="label">Tổng điểm</span>
+                        <span id="total-score" class="value">0.00</span>
+                        <span style="font-size:14px;font-weight:700;color:#1d4ed8;">/ 10</span>
+                    </div>
+                </div>
+
+                <div class="result-grid">
+                    <div class="stat-card">
+                        <span class="stat-label">Phần A (Trắc nghiệm 4 lựa chọn)</span>
+                        <span id="part1-score" class="stat-val">0/50 câu (0.00đ)</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Phần B (Trắc nghiệm Đúng/Sai)</span>
+                        <span id="part2-score" class="stat-val">0.00đ / 4.00đ</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Số câu / ý làm đúng</span>
+                        <span id="correct-summary" class="stat-val">0/50 câu • 0/24 ý</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Thời gian hoàn thành</span>
+                        <span id="time-taken" class="stat-val">00 phút 00 giây</span>
+                    </div>
+                </div>
+
+                <div style="margin-top:16px;text-align:right;">
+                    <button class="btn-secondary" onclick="confirmReset()">Làm lại bài ôn tập</button>
+                </div>
+            </div>
+
+            <!-- Part A -->
+            <section class="section-card">
+                <div class="section-header-p1">
+                    <h2>A/ TRẮC NGHIỆM NHIỀU LỰA CHỌN (50 câu)</h2>
+                    <p>Thí sinh trả lời từ câu 1 đến câu 50. Mỗi câu hỏi thí sinh chỉ chọn một phương án đúng nhất.</p>
+                </div>
+                <div id="part1-container"></div>
+            </section>
+
+            <!-- Part B -->
+            <section class="section-card">
+                <div class="section-header-p2">
+                    <h2>B/ PHẦN TRẮC NGHIỆM ĐÚNG SAI (6 câu)</h2>
+                    <p>Thí sinh trả lời từ câu 1 đến câu 6. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn Đúng hoặc Sai.</p>
+                </div>
+                <div id="part2-container"></div>
+            </section>
+        </div>
+
+        <!-- Right Column: Navigator -->
+        <aside id="navigator-panel">
+            <div class="sidebar-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                    <h3 style="font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;">Bảng điều hướng</h3>
+                    <span id="total-progress" style="font-size:12px;font-weight:700;color:var(--primary);background:var(--primary-light);padding:2px 8px;border-radius:99px;">Đã làm: 0/56</span>
+                </div>
+
+                <div id="live-score-pill" class="hidden" style="background:#dcfce7;border:1px solid #86efac;color:#15803d;padding:8px 12px;border-radius:10px;font-size:13px;font-weight:800;text-align:center;margin-bottom:14px;">
+                    Tổng điểm: <span id="sidebar-score-val">0.00</span> / 10 điểm
+                </div>
+
+                <div>
+                    <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#475569;">
+                        <span>Phần A (50 câu)</span>
+                        <span id="p1-progress" style="color:var(--primary);">0/50</span>
+                    </div>
+                    <div id="nav-part1" class="nav-grid-p1"></div>
+                </div>
+
+                <div>
+                    <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#475569;">
+                        <span>Phần B (6 câu - 24 ý)</span>
+                        <span id="p2-progress" style="color:var(--indigo);">0/24 ý</span>
+                    </div>
+                    <div id="nav-part2" class="nav-grid-p2"></div>
+                </div>
+
+                <div class="legend-grid">
+                    <div class="legend-item"><span class="dot" style="background:var(--primary);"></span> Đã làm</div>
+                    <div class="legend-item"><span class="dot" style="background:#f8fafc;border:1px solid #cbd5e1;"></span> Chưa làm</div>
+                    <div class="legend-item"><span class="dot" style="background:#16a34a;"></span> Đúng</div>
+                    <div class="legend-item"><span class="dot" style="background:#d97706;"></span> Đúng 1 phần</div>
+                    <div class="legend-item"><span class="dot" style="background:#dc2626;"></span> Sai / Bỏ trống</div>
+                </div>
+
+                <div class="btn-group-sidebar">
+                    <button id="submit-btn" class="btn-submit" onclick="confirmSubmit()">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <span>Nộp bài & Chấm điểm</span>
+                    </button>
+                    <button class="btn-reset-outline" onclick="confirmReset()">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                        <span>Làm lại</span>
+                    </button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Mobile Floating Button -->
+    <button class="mobile-fab" onclick="scrollToEl('navigator-panel')">
+        <span>Phiếu trả lời</span>
+    </button>
+
+    <script>
+        // Dữ liệu Phần A: 50 câu trắc nghiệm nhiều lựa chọn
+        const part1Questions = [
+            { id: 1, question: "Đâu không phải là cụm từ viết tắt của các trụ cột trong Cộng đồng ASEAN?", options: ["A. APSC", "B. ASCC", "C. CSDP", "D. AEC"], answer: 2 },
+            { id: 2, question: "Hội nghị Cấp cao ASEAN lần thứ 37 (2020) diễn ra ở quốc gia nào sau đây?", options: ["A. Xu-đăng.", "B. Xi-ri.", "C. Bun-ga-ri.", "D. Việt Nam."], answer: 3 },
+            { id: 3, question: "Các nước ASEAN đã kí kết văn kiện nào sau đây vào năm 2003?", options: ["A. Tuyên bố Ba-li II.", "B. Tuyên ngôn Quốc tế Nhân quyền.", "C. Hiến chương Liên hợp quốc.", "D. Hiến chương ASEAN."], answer: 0 },
+            { id: 4, question: "Nội dung nào sau đây là triển vọng của Cộng đồng ASEAN sau năm 2015?", options: ["A. Vị thế ngày càng được nâng cao.", "B. Thống nhất được mô hình kinh tế.", "C. Có sự đa dạng về chế độ chính trị.", "D. Trở thành nền kinh tế thứ hai thế giới."], answer: 0 },
+            { id: 5, question: "Trong quá trình phát triển, Cộng đồng ASEAN (thành lập năm 2015) phải đối mặt với thách thức an ninh phi truyền thống nào sau đây?", options: ["A. Tội phạm xuyên quốc gia, dịch bệnh.", "B. Khoảng cách giàu nghèo giữa các nước.", "C. Sự suy yếu của hệ thống xã hội chủ nghĩa.", "D. Chưa có được hợp tác trong nội khối."], answer: 0 },
+            { id: 6, question: "Cộng đồng ASEAN được thành lập (2015) dựa trên một trong những trụ cột nào sau đây?", options: ["A. Cộng đồng Khoa học ASEAN.", "B. Cộng đồng Quân sự ASEAN.", "C. Cộng đồng Tư tưởng ASEAN.", "D. Cộng đồng Kinh tế ASEAN."], answer: 3 },
+            { id: 7, question: "Một trong những nội dung chính của Kế hoạch tổng thể xây dựng Cộng đồng Văn hoá Xã hội ASEAN là", options: ["A. bảo vệ sở hữu trí tuệ.", "B. phát triển cơ sở hạ tầng.", "C. bảo đảm bền vững môi trường.", "D. bảo vệ người tiêu dùng."], answer: 2 },
+            { id: 8, question: "Cộng đồng Chính trị - An ninh của Cộng đồng ASEAN hướng đến mục tiêu", options: ["A. lấy phát triển con người là trung tâm.", "B. đảm bảo hòa bình và an ninh khu vực.", "C. xây dựng một nền sản xuất thống nhất.", "D. phát huy các giá trị văn hóa riêng biệt."], answer: 1 },
+            { id: 9, question: "Một trong những nội dung chính của Kế hoạch tổng thể xây dựng Cộng đồng Văn hoá - Xã hội ASEAN (2009) là", options: ["A. phát triển con người.", "B. phát triển thương mại điện tử.", "C. thúc đẩy cạnh tranh về kinh tế.", "D. bảo vệ người tiêu dùng."], answer: 0 },
+            { id: 10, question: "Cộng đồng Văn hóa - Xã hội ASEAN (ASCC) là khuôn khổ hợp tác hướng tới xây dựng một ASEAN lấy yếu tố nào sau đây làm trung tâm?", options: ["A. Giáo dục.", "B. Con người.", "C. Y tế.", "D. Ngoại giao."], answer: 1 },
+            { id: 11, question: "Năm 1997, văn kiện nào sau đây của tổ chức ASEAN đã được thông qua?", options: ["A. Tuyên bố Cua-la Lăm-pua.", "B. Tuyên bố về khu vực hòa bình, tự do và trung lập.", "C. Tầm nhìn ASEAN 2020.", "D. Hiệp ước Thân thiện và hợp tác ở Đông Nam Á."], answer: 2 },
+            { id: 12, question: "Cộng đồng Kinh tế ASEAN được thành lập nhằm mục tiêu nào sau đây?", options: ["A. Xây dựng ASEAN thành khu vực kinh tế ổn định, thịnh vượng, cạnh tranh cao.", "B. Xây dựng ASEAN thành khu vực có nền kinh tế phát triển mạnh nhất thế giới.", "C. Xây dựng ASEAN thành cộng đồng lấy con người và bình đẳng làm trung tâm.", "D. Phát huy các giá trị văn hóa truyền thống của khu vực, tạo dựng bản sắc ASEAN."], answer: 0 },
+            { id: 13, question: "Một trong những nội dung của Cộng đồng Kinh tế ASEAN là", options: ["A. Xây dựng một xã hội chia sẻ, hòa thuận, đùm bọc lẫn nhau.", "B. Tạo ra một thị trường chung và cơ sở sản xuất thống nhất.", "C. Tạo dựng một môi trường hòa bình và an ninh ở khu vực.", "D. Thúc đẩy trao đổi văn hóa, đề cao thống nhất trong đa dạng."], answer: 1 },
+            { id: 14, question: "Sự kiện nào sau đây được Đảng Cộng sản Đông Dương xác định là thời cơ của cách mạng tháng Tám 1945?", options: ["A. Chiến tranh thế giới thứ hai bùng nổ.", "B. Mỹ phát động cuộc Chiến tranh lạnh.", "C. Phát xít Đức tấn công xâm lược Liên Xô.", "D. Chính phủ thân Nhật hoang mang rệu rã."], answer: 3 },
+            { id: 15, question: "Hành động thể hiện sự nhạy bén, kịp thời của Đảng Cộng sản Đông Dương trước những chuyển biến của tình hình thế giới vào đầu tháng Tám năm 1945 là", options: ["A. thành lập Ủy ban dân tộc giải phóng Việt Nam.", "B. đã gấp rút thành lập 19 ban xung phong Nam tiến.", "C. triệu tập Hội nghị toàn quốc của Đảng tại Tân Trào.", "D. lập Ủy ban khởi nghĩa toàn quốc, ra quân lệnh số 1."], answer: 3 },
+            { id: 16, question: "Sự kiện nào sau đây làm thay đổi việc xác định đối tượng của cách mạng Việt Nam trong quá trình chuẩn bị cho Cách mạng tháng Tám năm 1945?", options: ["A. Ngày 9/3/1945, Nhật đảo chính Pháp độc chiếm Đông Dương.", "B. Ngày 13/8/1945, Ủy ban khởi nghĩa Toàn quốc ra Quân lệnh số 1.", "C. Ngày 16-17/8/1945, Đại hội quốc dân tiến hành họp ở Tân Trào.", "D. Ngày 15/8/1945, chính phủ Nhật đầu hàng Đồng minh vô điều kiện."], answer: 0 },
+            { id: 17, question: "Nội dung nào sau đây phản ánh không đúng về Đại hội Quốc dân ngày 16, 17 - 8 - 1945 tại Tân Trào (Sơn Dương - Tuyên Quang)?", options: ["A. Là một bước tiến nhảy vọt trong thực hiện thể chế dân chủ.", "B. Là cơ sở pháp lí đầu tiên cho chính quyền cách mạng sau này.", "C. Tạo nền tảng cho việc định hình thể chế dân chủ cộng hòa.", "D. Bước quá độ, tiền đề cho việc thành lập Quốc hội chính thức."], answer: 0 },
+            { id: 18, question: "Đại hội Quốc dân được triệu tập ở Tân Trào (Tuyên Quang) vào tháng 8 năm 1945 có ý nghĩa nào sau đây?", options: ["A. Đề ra chủ trương khởi nghĩa giành chính quyền.", "B. Quyết định những vấn đề chiến lược của đất nước.", "C. Khẳng định sức mạnh của cơ quan quyền lực cao nhất.", "D. Tăng cường sức mạnh nội lực của dân tộc."], answer: 3 },
+            { id: 19, question: "Đại hội Quốc dân Tân Trào (8 -1945) ở Việt Nam có ý nghĩa nào sau đây?", options: ["A. Thúc đẩy tiến trình đấu tranh giải phóng dân tộc.", "B. Tập dượt Đảng viên trong quá trình đấu tranh.", "C. Thúc đẩy quá trình thống nhất hai miền đất nước.", "D. Chấm dứt tình trạng tranh chấp giữa các đảng."], answer: 0 },
+            {
+                id: 20,
+                quote: "“Hỡi quốc dân đồng bào !..Phát xít Nhật đã đầu hàng Đồng minh, quân Nhật đã bị tan rã tại khắp các mặt trận, kẻ thù chúng ta đã ngã gục ..”. (Ủy ban Khởi nghĩa toàn quốc, Quân lệnh số 1)",
+                question: "Đoạn thông tin trên phản ánh:",
+                options: [
+                    "A. điều kiện khách quan thuận lợi của Tổng khởi nghĩa tháng Tám.",
+                    "B. điều kiện chủ quan thuận lợi của Tổng khởi nghĩa tháng Tám.",
+                    "C. cách mạng tháng Tám đã thành công ở Việt Nam và Đông Dương.",
+                    "D. sự thất bại hoàn toàn của phe phát xít tại châu Á – Thái Bình Dương."
+                ],
+                answer: 0
+            },
+            { id: 21, question: "Đại hội Quốc dân được triệu tập ở Tân Trào – Tuyên Quang (8-1945) đã cử ra Ủy ban Dân tộc Giải phóng do ai làm chủ tịch?", options: ["A. Trần Huy Liệu", "B. Phạm Văn Đồng", "C. Hồ Chí Minh", "D. Lê Hồng Phong."], answer: 2 },
+            { id: 22, question: "Nội dung nào sau đây là điều kiện khách quan thuận lợi để Cách mạng tháng Tám năm 1945 ở Việt Nam diễn ra nhanh chóng và ít đổ máu?", options: ["A. Sự chuẩn bị chu đáo về lực lượng cách mạng.", "B. Quân Đồng minh vào Đông Dương giải giáp quân Nhật.", "C. Tầng lớp trung gian ngả hẳn về phía cách mạng.", "D. Quân phiệt Nhật Bản đầu hàng Đồng minh."], answer: 3 },
+            { id: 23, question: "Các tỉnh nào dưới đây giành chính quyền sớm nhất trong Cách mạng tháng Tám năm 1945 ở Việt Nam?", options: ["A. Bắc Giang, Hải Dương, Bình Định, Quảng Nam.", "B. Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam.", "C. Quảng Ngãi, Quảng Nam, Hà Tĩnh, Quảng Bình.", "D. Bắc Giang, Hà Nội, Huế, Sài Gòn."], answer: 1 },
+            { id: 24, question: "Trong kháng chiến chống thực dân Pháp (1945 – 1954), cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) của quân dân Việt Nam phản ánh nội dung nào sau đây ?", options: ["A. Buộc thực dân Pháp phải thay đổi âm mưu chiến lược trong cuộc chiến tranh.", "B. Biến cuộc tiến công của thực dân Pháp thành cuộc phân công của quân đội Việt Nam.", "C. Từng bước thực hiện đường lối chiến tranh nhân dân của Đảng Cộng sản Đông Dương.", "D. Tiêu diệt một bộ phận sinh lực địch và điển hình của lối đánh du kích chiến."], answer: 2 },
+            { id: 25, question: "Lời kêu gọi toàn quốc kháng chiến chống Pháp của chủ tịch Hồ Chí Minh (19-12-1946) đã", options: ["A. làm thất bại âm mưu đánh nhanh thắng nhanh của thực dân Pháp.", "B. hoàn chỉnh những nội dung của đường lối kháng chiến chống Pháp.", "C. đáp ứng đòi hỏi khách quan của lịch sử và nguyện vọng dân tộc.", "D. đưa cách mạng Việt Nam bước sang giai đoạn “vừa đánh, vừa đàm”."], answer: 2 },
+            { id: 26, question: "Tháng 12-1946, Đảng Cộng sản Đông Dương và Chính phủ Việt Nam Dân chủ Cộng hòa có quyết định nào sau đây?", options: ["A. Phát động toàn quốc kháng chiến chống thực dân Pháp.", "B. Thành lập Mặt trận Dân tộc giải phóng miền Nam Việt Nam.", "C. Tiến hành công cuộc Đổi mới đất nước trên các lĩnh vực.", "D. Đưa Đảng Lao động Việt Nam ra hoạt động công khai."], answer: 0 },
+            { id: 27, question: "Đường lối kháng chiến chống thực dân Pháp của nhân dân Việt Nam (1946-1954) không có nội dung nào sau đây?", options: ["A. Trường kì.", "B. Tự quyết.", "C. Toàn dân.", "D. Toàn diện."], answer: 1 },
+            { id: 28, question: "Những kết quả đạt được trong cuộc chiến đấu chống thực dân Pháp ở các đô thị Bắc vĩ tuyến 16 của quân dân Việt Nam (từ tháng 12 - 1946 đến tháng 2 - 1947) đã", options: ["A. tạo tiền đề cho những thắng lợi tiếp theo của cuộc kháng chiến.", "B. cho thấy sự chuẩn bị đầy đủ về lực lượng của ta trước âm mưu của kẻ thù.", "C. cho thấy quân dân Việt Nam hoàn toàn có thể đánh bại thực dân Pháp.", "D. làm phá sản kế hoạch đánh nhanh thắng nhanh của thực dân Pháp."], answer: 0 },
+            { id: 29, question: "Ngày 19 - 12 - 1946, thay mặt Trung ương Đảng và Chính phủ, Chủ tịch Hồ Chí Minh phát động toàn quốc kháng chiến chống thực dân Pháp. Sự kiện này chứng tỏ", options: ["A. công cuộc chuẩn bị cho kháng chiến lâu dài của Việt Nam đã hoàn thiện.", "B. âm mưu câu kết giữa quân Pháp và quân Trung Hoa Dân quốc bị phá vỡ.", "C. Đảng và Chính phủ đã chọn đúng thời cơ để phát động cuộc kháng chiến.", "D. nhân dân Việt Nam quyết không nhượng bộ lợi ích tối cao của dân tộc."], answer: 3 },
+            { id: 30, question: "Đảng và Chính phủ Việt Nam quyết định phát động toàn quốc kháng chiến chống thực dân Pháp vào ngày 19 - 12 -1946 vì", options: ["A. nền độc lập, chủ quyền của dân tộc bị đe dọa nghiêm trọng.", "B. thực dân Pháp tiến hành thành lập chính phủ Nam Kì tự trị.", "C. thực dân Pháp bắt đầu đánh chiếm các đô thị ở phía Bắc.", "D. thực dân Pháp đang mở rộng cuộc đánh chiếm Nam Bộ."], answer: 0 },
+            { id: 31, question: "Sự kiện nào đánh dấu thực dân Pháp chính thức mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai (1945-1954)?", options: ["A. Cuộc kháng chiến toàn quốc bùng nổ (19/12/1946).", "B. quân Pháp tấn công các cơ quan đầu não của ta tại Hà Nội.", "C. quân Pháp nổ súng đánh chiếm Sài Gòn (23/9/1945).", "D. quân Pháp gửi tối hậu thư đòi kiểm soát Hà Nội (12/1946)."], answer: 2 },
+            { id: 32, question: "Cuộc chiến đấu của nhân dân Nam Bộ (1945 - 1946) đã bước đầu làm thất bại kế hoạch nào sau đây của thực dân Pháp?", options: ["A. Chiến tranh tổng lực.", "B. “Việt Nam hóa chiến tranh”.", "C. Giải phóng miền Nam.", "D. “Đánh nhanh, thắng nhanh”."], answer: 3 },
+            { id: 33, question: "Thắng lợi của quân dân Việt Nam trong chiến dịch Biên giới thu - đông năm 1950 có ý nghĩa nào sau đây?", options: ["A. Đã buộc Pháp phải chuyển sang đánh lâu dài với ta trên các chiến trường.", "B. Đưa quân đội ta vươn lên giành quyền chủ động trên khắp các chiến trường.", "C. Là thắng lợi quân sự lớn nhất của cuộc kháng chiến chống thực dân Pháp.", "D. Đã phá vỡ tình trạng nước ta bị bao vây, cô lập sau Cách mạng tháng Tám."], answer: 3 },
+            { id: 34, question: "Trong quá trình triển khai chiến lược Chiến tranh đặc biệt (1961 - 1965) ở miền Nam Việt Nam, đế quốc Mỹ đã", options: ["A. mở rộng chiến tranh ra toàn Đông Dương.", "B. tăng cường lực lượng quân đồng minh.", "C. tiến hành dồn dân lập “ấp chiến lược”.", "D. mở các cuộc hành quân sang Cam-pu-chia."], answer: 2 },
+            { id: 35, question: "Trong những năm 1961-1965, thắng lợi nào sau đây của quân dân miền Nam Việt Nam đã mở ra khả năng đánh bại chiến lược Chiến tranh đặc biệt của Mỹ?", options: ["A. Ấp Bắc.", "B. Cao Bằng.", "C. Đoan Hùng.", "D. Việt Bắc."], answer: 0 },
+            { id: 36, question: "Trong chiến lược Chiến tranh đặc biệt (1961-1965) ở miền Nam Việt Nam, Mỹ và chính quyền Sài Gòn không thực hiện biện pháp nào dưới đây?", options: ["A. Triển khai hoạt động chống phá miền Bắc.", "B. Tiến hành các cuộc hành quân càn quét.", "C. Mở những cuộc hành quân “tìm diệt”.", "D. Tiến hành dồn dân lập “ấp chiến lược”."], answer: 2 },
+            { id: 37, question: "Những năm 1960 - 1975, Mặt trận Dân tộc giải phóng miền Nam Việt Nam (20-12-1960) có vai trò nào sau đây đối với cách mạng Việt Nam?", options: ["A. Lãnh đạo nhân dân hai miền hoàn thành nhiệm vụ “đánh cho Mĩ cút, Ngụy nhào”.", "B. Đưa miền Bắc trở thành hậu phương vững chắc trong cuộc kháng chiến chống Mỹ.", "C. Hình thành đội quân chủ lực đầu tiên của lực lượng vũ trang cách mạng Việt Nam.", "D. Đoàn kết được mọi lực lượng yêu nước ở miền Nam tham gia chống Mĩ, cứu nước."], answer: 3 },
+            { id: 38, question: "Vào những năm 1954 - 1960, phong trào đấu tranh nào sau đây đã diễn ra ở miền Nam Việt Nam?", options: ["A. Đồng khởi.", "B. Phá “ấp chiến lược”.", "C. Xóa nạn mù chữ.", "D. Thi đua “Hai tốt”."], answer: 0 },
+            { id: 39, question: "Trong giai đoạn 1954 – 1965, thắng lợi nào sau đây của quân dân miền Nam bước đầu chứng tỏ sự đúng đắn của Đảng Lao động Việt Nam trong việc chuyển hướng đấu tranh?", options: ["A. Ấp Bắc.", "B. Đồng khởi.", "C. Bình Giã.", "D. Vạn Tường."], answer: 1 },
+            { id: 40, question: "Nội dung nào sau đây phản ánh đúng điểm tương đồng giữa chiến dịch Điện Biên Phủ (1954) và chiến dịch Hồ Chí Minh (1975) ở Việt Nam?", options: ["A. Sử dụng kết hợp các phương châm: “thần tốc, táo bạo, bất ngờ, chắc thắng”.", "B. Mở rộng vùng giải phóng, hoàn thành cách mạng dân tộc trên cả nước.", "C. Đập tan hoàn toàn cơ quan đầu não của chính quyền thực dân và tay sai.", "D. Là thắng lợi có ý nghĩa quyết định đối với việc kết thúc cuộc kháng chiến."], answer: 3 },
+            { id: 41, question: "Những thành tựu kinh tế-xã hội miền Bắc có ý nghĩa nào sau đây đối với cuộc kháng chiến chống Mỹ (1954-1975) của nhân dân Việt Nam?", options: ["A. Đưa miền Bắc trở thành tiền tuyến lớn, góp phần quyết định thắng lợi đối với miền Nam.", "B. Khẳng định vai trò quyết định nhất của miền Bắc đối với cuộc kháng chiến chống Mỹ.", "C. Hoàn thành cách mạng xã hội chủ nghĩa ở miền Bắc, đánh bại cuộc chiến tranh phá hoại của Mỹ.", "D. Là yếu tố quyết định buộc Mỹ phải thay đổi chiến lược chiến tranh trên chiến trường miền Nam."], answer: 1 },
+            { id: 42, question: "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 đánh dấu bước ngoặt của cuộc kháng chiến chống Mĩ vì", options: ["A. hoàn thành thắng lợi mục tiêu đánh cho \"Mĩ cút\" của quân dân miền Nam.", "B. hòa bình lập lại ở miền Bắc và bắt đầu công cuộc xây dựng chủ nghĩa xã hội.", "C. chuyển cách mạng miền Nam sang thế tiến công và làm chủ mọi chiến trường.", "D. thể hiện bước phát triển vượt bậc về hướng tiến công của Quân Giải phóng."], answer: 3 },
+            { id: 43, question: "Chiến thắng Vạn Tường (1965), cuộc Tổng tiến công và nổi dậy Mậu Thân (1968) của quân dân miền Nam Việt Nam đều", options: ["A. tác động mạnh tới hành động của quân viễn chinh Mỹ.", "B. mở đầu khả năng thắng Mỹ trong Chiến tranh cục bộ.", "C. buộc Mỹ phải xuống thang cuộc chiến tranh xâm lược.", "D. mở ra bước ngoặt mới của cuộc kháng chiến chống Mỹ."], answer: 0 },
+            { id: 44, question: "Nhận xét nào sau đây phản ánh không đúng ý nghĩa cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân miền Nam Việt Nam?", options: ["A. Buộc đế quốc Mỹ phải thay đổi một chiến lược quân sự mới ở Việt Nam.", "B. Góp phần bảo vệ công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc.", "C. Mở ra bước ngoặt quan trọng đầu tiên của cuộc kháng chiến chống Mỹ.", "D. Đưa ngoại giao trở thành mặt trận quan trọng, có ý nghĩa chiến lược."], answer: 2 },
+            { id: 45, question: "Nội dung nào không phản ánh đúng ý nghĩa của Tổng tiến công và nổi dậy xuân Mậu Thân (1968) của quân dân miền Nam Việt Nam?", options: ["A. Mở ra bước ngoặt của cuộc kháng chiến chống Mỹ.", "B. Buộc Mỹ kí hiệp định chấm dứt chiến tranh xâm lược.", "C. Làm phá sản chiến lược \"Chiến tranh cục bộ\" của Mỹ.", "D. Buộc Mỹ phải tuyên bố chấm dứt chiến tranh phá hoại miền Bắc."], answer: 1 },
+            { id: 46, question: "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân năm 1968 của quân dân Việt Nam không tác động đến việc Mĩ", options: ["A. chấp nhận đàm phán để bàn về chấm dứt chiến tranh Việt Nam.", "B. bị lung lay ý chí, rút toàn bộ quân đội xâm lược", "C. phải tuyên bố ngừng ném bom phá hoại miền Bắc", "D. phải tuyên bố “Mĩ hóa” trở lại chiến tranh xâm lược Việt Nam"], answer: 3 },
+            { id: 47, question: "Chiến dịch Biên giới thu - đông năm 1950 và cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 đều", options: ["A. thúc đẩy cuộc kháng chiến chống thực dân phát triển mạnh mẽ.", "B. tiến công quân sự kết hợp với nổi dậy giành quyền làm chủ.", "C. diễn ra khi kẻ thù phán đoán sai hướng tiến công của quân ta.", "D. có sự điều chỉnh về phương châm tác chiến, đảm bảo thắng lợi."], answer: 0 },
+            { id: 48, question: "Trong giai đoạn 1965-1968, quân dân miền Bắc Việt Nam đã", options: ["A. tập trung vào cuộc cải cách ruộng đất, triệt để giảm tô, giảm tức.", "B. tạm gác việc sản xuất để chống chiến tranh phá hoại lần hai của Mỹ.", "C. tập trung cải tạo quan hệ sản xuất, bước đầu phát triển kinh tế- xã hội.", "D. Nỗ lực và quyết tâm thực hiện nhiều nhiệm vụ trong thời chiến."], answer: 3 },
+            { id: 49, question: "Trong giai đoạn 1965 - 1973, quân dân miền Bắc Việt Nam thực hiện một trong những nhiệm vụ nào sau đây?", options: ["A. Chống chiến tranh phá hoại của Mỹ.", "B. Chống chiến lược Chiến tranh đặc biệt.", "C. Hoàn thành công nghiệp hóa đất nước.", "D. Hoàn thành xây dựng chủ nghĩa xã hội"], answer: 0 },
+            { id: 50, question: "Luận điểm nào sau đây phản ánh đúng về sự phát triển của đấu tranh ngoại giao trong cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) ở Việt Nam?", options: ["A. Từng bước thoát khỏi lệ thuộc vào các nước lớn để xây dựng nền ngoại giao độc lập, tự chủ.", "B. Chuyển hóa thắng lợi quân sự thành kết quả pháp lý, thúc đẩy sự nghiệp giải phóng dân tộc.", "C. Khởi điểm là một bộ phận của đấu tranh quân sự sau đó tách riêng thành một mặt trận độc lập.", "D. Phát triển từ quan hệ với các nước láng giềng sang quan hệ rộng rãi với cộng đồng quốc tế."], answer: 1 }
+        ];
+
+        // Dữ liệu Phần B: 6 câu trắc nghiệm Đúng/Sai
+        const part2Questions = [
+            {
+                id: 1,
+                context: `<p style="font-weight:600;margin-bottom:6px;">Đọc đoạn tư liệu sau đây:</p>
+                <div class="context-box">
+                    “Cách mạng Tháng Tám ở Việt Nam là cuộc cách mạng dân tộc dân chủ nhân dân điển hình ở một nước thuộc địa nửa phong kiến do giai cấp công nhân lãnh đạo. Thắng lợi ấy đã đưa dân tộc Việt Nam bước vào kỷ nguyên mới, kỷ nguyên độc lập tự do và chủ nghĩa xã hội. Đó là thắng lợi của đường lối giương cao ngọn cờ độc lập dân tộc, dân chủ của giai cấp công nhân, kết hợp chặt chẽ hai nhiệm vụ chống đế quốc và chống phong kiến. Đó là thắng lợi của đường lối đoàn kết toàn dân, sử dụng bạo lực cách mạng để lật đổ ách thống trị của đế quốc và phong kiến. Đó là sự tài tình, sáng tạo của Đảng trong việc tạo thời cơ, nắm vững thời cơ, khởi nghĩa giành chính quyền trong cả nước.”
+                </div>
+                <div class="source-text">(Hồ Chí Minh toàn tập, NXB chính trị Quốc gia, H.2002, tập 6, tr.629)</div>`,
+                statements: [
+                    { key: 'a', text: "Cách mạng tháng Tám năm 1945 ở Việt Nam là cuộc cách mạng có sự kết hợp giữa tổng khởi nghĩa và sự nổi dậy của quần chúng.", answer: true },
+                    { key: 'b', text: "Cách mạng Tháng Tám năm 1945 ở Việt Nam là cuộc cách mạng dân tộc dân chủ nhân dân điển hình ở một nước thuộc địa nửa phong kiến do giai cấp công nhân lãnh đạo, đứng đầu là Đảng Cộng Sản Đông Dương.", answer: true },
+                    { key: 'c', text: "Cách mạng tháng Mười Nga năm 1917 và cách mạng tháng Tám năm 1945 đều là cuộc cách mạng giải phóng dân tộc, góp phần giải trừ chủ nghĩa thực dân, phát xít trên thế giới.", answer: false },
+                    { key: 'd', text: "Trong tiến trình cách mạng, Đảng ta luôn giương cao và thực hiện song song hai nhiệm vụ chống đế quốc và phong kiến.", answer: false }
+                ]
+            },
+            {
+                id: 2,
+                context: `<p style="font-weight:600;margin-bottom:6px;">Cho đoạn tư liệu sau đây:</p>
+                <div class="context-box">
+                    “Cách mạng tháng Tám là một sự kiện vĩ đại trong lịch sử dân tộc Việt Nam. Với sự thắng lợi của Cách mạng tháng Tám, xiềng xích nô lệ mà thực dân Pháp và phát xít Nhật trói buộc nhân dân ta trong suốt 80 năm đã bị đập tan, chế độ quân chủ chuyên chế từng ngự trị và tồn tại nghìn năm đã bị lật nhào. Nước ta từ một nước thuộc địa đã trở thành một quốc gia độc lập với chính thể dân chủ cộng hòa, dân ta từ thân phận nô lệ đã vươn dậy, trở thành người tự do, người chủ đất nước mình. Với thắng lợi của cuộc Cách mạng tháng Tám, lịch sử dân tộc Việt Nam ta khởi đầu một bước nhảy vọt quan trọng, khởi đầu một kỷ nguyên mới”.
+                </div>
+                <div class="source-text">(Nguyễn Quang Ngọc (2007), Tiến trình lịch sử Việt Nam, NXB Giáo dục Hà Nội, 2007, tr.296)</div>`,
+                statements: [
+                    { key: 'a', text: "Đoạn tư liệu trên viết về ý nghĩa của cuộc Cách mạng tháng Tám năm 1945 ở Việt Nam đối với thế giới.", answer: false },
+                    { key: 'b', text: "Cách mạng tháng Tám năm 1945 là một cuộc cách mạng có tính dân chủ bởi nó đã lật nhào chế độ quân chủ tồn tại hàng nghìn năm, đưa quần chúng nhân dân từ thân phận nô lệ lên địa vị làm chủ đất nước.", answer: true },
+                    { key: 'c', text: "Thắng lợi của Cách mạng tháng Tám năm 1945 đã giúp nhân dân Việt Nam hoàn thành triệt để mọi nhiệm vụ của cuộc cách mạng dân tộc dân chủ nhân dân, trong đó có mục tiêu “người cày có ruộng”.", answer: false },
+                    { key: 'd', text: "Thắng lợi của Cách mạng Tháng Tám năm 1945 đã chứng minh tính cách mạng, khoa học của học thuyết Mác - Lênin về tiến hành cách mạng vô sản ở các nước thuộc địa.", answer: false }
+                ]
+            },
+            {
+                id: 3,
+                context: `<p style="font-weight:600;margin-bottom:6px;">Đọc đoạn tư liệu sau đây:</p>
+                <div class="context-box">
+                    “Vậy nhiệm vụ cơ bản của cách mạng Việt Nam là gì? là:<br>
+                    1. Đánh đuổi bọn đế quốc xâm lược, làm cho Việt Nam hoàn toàn thống nhất và độc lập;<br>
+                    2. Xóa bỏ những tàn tích phong kiến và nửa phong kiến, làm cho người cày có ruộng, phát triển chế độ dân chủ nhân dân;<br>
+                    3. Gây dựng cơ sở cho chủ nghĩa xã hội.”
+                </div>
+                <div class="source-text">(Đảng Cộng sản Việt Nam, Văn kiện Đảng toàn tập, Tập 12, NXB Chính trị quốc gia, 2001, tr.75)</div>`,
+                statements: [
+                    { key: 'a', text: "Nhân dân Việt Nam thực hiện nhiệm vụ “làm cho Việt Nam hoàn toàn thống nhất” nhằm đánh bại âm mưu chia cắt của kẻ thù.", answer: true },
+                    { key: 'b', text: "Đoạn tư liệu trên xác định rõ nhiệm vụ dân tộc và dân chủ của cách mạng Việt Nam trong kháng chiến chống Mỹ, cứu nước 1954 - 1975.", answer: false },
+                    { key: 'c', text: "Xây dựng cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội là một trong những nhiệm vụ của nhân dân Việt Nam trong thời kì 1945 - 1975.", answer: true },
+                    { key: 'd', text: "Nhiệm vụ “phản đế”, “phản phong kiến” và “Gây dựng cơ sở cho chủ nghĩa xã hội” là những nhiệm vụ cơ bản trong tiến trình đi lên chủ nghĩa xã hội ở nước ta.", answer: true }
+                ]
+            },
+            {
+                id: 4,
+                context: `<p style="font-weight:600;margin-bottom:6px;">Cho đoạn tư liệu sau:</p>
+                <div class="context-box">
+                    “Đại hội X của Đảng chính thức khẳng định kinh tế tư nhân là một trong những động lực của nền kinh tế […] Nghị quyết số 10-NQ/TW, ngày 3-6-2017, “Về phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa” với các mục tiêu cụ thể và 5 nhóm giải pháp khuyến khích, hỗ trợ phát triển khu vực kinh tế tư nhân. […] Theo Điều 51, Hiến pháp năm 2013, nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam có nhiều hình thức sở hữu, nhiều thành phần kinh tế; kinh tế nhà nước giữ vai trò chủ đạo; các thành phần kinh tế đều là bộ phận cấu thành quan trọng của nền kinh tế quốc dân, bình đẳng, hợp tác và cạnh tranh theo pháp luật. Nhà nước khuyến khích, tạo điều kiện để doanh nhân, doanh nghiệp (DN) và cá nhân, tổ chức khác đầu tư, sản xuất, kinh doanh”.
+                </div>
+                <div class="source-text">(Nguyễn Văn Thành, Trần Kim Chung, Một số vấn đề lý luận - thực tiễn về phát triển kinh tế tư nhân ở Việt Nam, https://www.tapchicongsan.org.vn/ ngày 18-4-2023)</div>`,
+                statements: [
+                    { key: 'a', text: "Kinh tế tư nhân được xác định là “động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa” thể hiện sự phát triển lí luận của Đảng trên cơ sở đa dạng hình thức sở hữu và giữ vững định hướng xã hội chủ nghĩa.", answer: true },
+                    { key: 'b', text: "Theo tư liệu, trong nền kinh tế thị trường định hướng xã hội chủ nghĩa, các thành phần kinh tế có vị trí, vai trò như nhau và đều bình đẳng, hợp tác, cạnh tranh theo pháp luật.", answer: false },
+                    { key: 'c', text: "Trong quá trình Đổi mới, việc Đảng và Nhà nước Việt Nam ban hành hệ thống nghị quyết, văn bản luật đã từng bước hoàn thiện cơ chế, chính sách tạo lực đẩy cho kinh tế tư nhân phát triển.", answer: true },
+                    { key: 'd', text: "Hiến pháp nước Cộng hòa xã hội xã hội chủ nghĩa Việt Nam năm 2013 là văn bản đầu tiên xác định kinh tế Việt Nam có nhiều hình thức sở hữu, nhiều thành phần kinh tế.", answer: false }
+                ]
+            },
+            {
+                id: 5,
+                context: `<p style="font-weight:600;margin-bottom:6px;">Cho đoạn tư liệu sau đây:</p>
+                <div class="context-box">
+                    “Sau gần 40 năm thực hiện công cuộc đổi mới, khu vực nông nghiệp, nông dân, nông thôn có bước phát triển mạnh mẽ. Diện mạo nông thôn ngày càng khang trang, sạch đẹp, kết cấu hạ tầng hiện đại; đời sống của nông dân và cư dân nông thôn liên tục được cải thiện, tỷ lệ hộ nghèo giảm nhanh; chỉ số phát triển con người (HDI) tăng liên tục trong nhiều năm qua. Đó là thành tựu to lớn của toàn Đảng, toàn dân, toàn quân ta trong tiến trình đổi mới tư duy về phát triển kinh tế nói chung và phát triển nông nghiệp, nông dân, nông thôn nói riêng”.
+                </div>
+                <div class="source-text">(Nguyễn Duy Hưng, “Những thành tựu trong phát triển nông nghiệp, nông dân, nông thôn qua gần 40 năm thực hiện công cuộc đổi mới”, Tạp chí Cộng sản, ngày 21-11-2024)</div>`,
+                statements: [
+                    { key: 'a', text: "Việc “tỷ lệ hộ nghèo giảm nhanh và chỉ số HDI tăng liên tục” chứng tỏ công cuộc đổi mới không chỉ chú trọng tăng trưởng kinh tế mà còn gắn liền với tiến bộ, công bằng xã hội.", answer: true },
+                    { key: 'b', text: "Sự thay đổi “diện mạo nông thôn” là thành quả của chủ trương đẩy mạnh công nghiệp hóa, hiện đại hóa chú trọng nông nghiệp, nông thôn được Đảng đề ra ngay từ khi tiến hành Đổi mới đất nước.", answer: false },
+                    { key: 'c', text: "Đoạn tư liệu trên phản ánh thành tựu trên các lĩnh vực nông nghiệp, nông thôn, nông dân trong quá trình tiến hành tập thể hóa nông nghiệp trong công cuộc Đổi mới (từ năm 1986) ở Việt Nam.", answer: false },
+                    { key: 'd', text: "Những thành tựu đề cập trong tư liệu là kết quả của sự kế thừa bài học trong Cách mạng tháng Tám (1945) về giải quyết triệt để vấn đề ruộng đất cho nông dân là điều kiện để thực hiện thành công nhiệm vụ cách mạng.", answer: false }
+                ]
+            },
+            {
+                id: 6,
+                context: `<p style="font-weight:600;margin-bottom:6px;">Đọc đoạn tư liệu sau đây:</p>
+                <div class="context-box">
+                    “Trong lò lửa của đấu tranh cách mạng và chiến tranh nhân dân, chủ nghĩa yêu nước truyền thống trong mỗi con người Việt Nam dần dần phát triển lên một chất lượng mới, một tầm cao mới, chủ nghĩa yêu nước trên lập trường giai cấp công nhân, gắn với chủ nghĩa Mác - Lênin, gắn độc lập dân tộc với chủ nghĩa xã hội, gắn giải phóng dân tộc với giải phóng giai cấp công nhân, giải phóng lao động, giải phóng xã hội, giải phóng con người, một chủ nghĩa yêu nước thấm nhuần chủ nghĩa nhân văn cách mạng. Có thể gọi đó là chủ nghĩa yêu nước Hồ Chí Minh”.
+                </div>
+                <div class="source-text">(Ban chỉ đạo tổng kết chiến tranh trực thuộc Bộ Chính trị, Chiến tranh cách mạng Việt Nam 1954 - 1975 Thắng lợi và bài học, NXB Chính trị Quốc gia, Hà Nội, 2000, tr. 188)</div>`,
+                statements: [
+                    { key: 'a', text: "Hiện nay, để thực hiện mục tiêu độc lập dân tộc và chủ nghĩa xã hội, Việt Nam cần nắm vững và kết hợp chặt chẽ hai nhiệm vụ chiến lược là giải phóng dân tộc và bảo vệ Tổ quốc.", answer: false },
+                    { key: 'b', text: "Chủ nghĩa yêu nước chính là sự kết hợp chặt chẽ giữa lí trí và tình cảm của con người, là hạt nhân để xây dựng khối đại đoàn kết toàn dân.", answer: true },
+                    { key: 'c', text: "Độc lập dân tộc và chủ nghĩa xã hội là mục tiêu xuyên suốt của các cuộc kháng chiến chống ngoại xâm trong lịch sử dân tộc Việt Nam.", answer: false },
+                    { key: 'd', text: "Sự truyền bá chủ nghĩa Mác - Lênin vào Việt Nam gắn liền với sự hình thành chủ nghĩa yêu nước và khối đại đoàn kết dân tộc.", answer: false }
+                ]
+            }
+        ];
+
+        // Trạng thái ứng dụng
+        let currentMode = 'exam'; // 'exam' | 'practice'
+        let isSubmitted = false;
+        let isPaused = false;
+        let timeLeft = 50 * 60; // 50 phút = 3000 giây
+        let timerInterval;
+
+        // Render giao diện câu hỏi và bảng điều hướng
+        function renderQuiz() {
+            const p1Container = document.getElementById('part1-container');
+            const navP1 = document.getElementById('nav-part1');
+            p1Container.innerHTML = '';
+            navP1.innerHTML = '';
+
+            part1Questions.forEach((q) => {
+                const qDiv = document.createElement('div');
+                qDiv.id = `p1-q-${q.id}`;
+                qDiv.className = 'question-item';
+
+                const quoteHtml = q.quote ? `<div class="q-quote">${q.quote}</div>` : '';
+
+                const optionsHtml = q.options.map((opt, oIdx) => `
+                    <div>
+                        <input type="radio" name="p1_q_${q.id}" id="p1_q_${q.id}_opt_${oIdx}" value="${oIdx}" class="option-input hidden" onchange="handleP1Select(${q.id}, ${oIdx})">
+                        <label for="p1_q_${q.id}_opt_${oIdx}" id="label_p1_q_${q.id}_opt_${oIdx}" class="option-label">
+                            ${opt}
+                        </label>
+                    </div>
+                `).join('');
+
+                qDiv.innerHTML = `
+                    <div class="q-title-row">
+                        <span class="q-badge">Câu ${q.id}</span>
+                        <div style="flex:1;">
+                            ${quoteHtml}
+                            <div class="q-text">${q.question}</div>
+                        </div>
+                    </div>
+                    <div class="options-list">
+                        ${optionsHtml}
+                    </div>
+                    <div id="feedback-p1-${q.id}" class="feedback-text hidden"></div>
+                `;
+                p1Container.appendChild(qDiv);
+
+                // Nút điều hướng Phần A
+                const navBtn = document.createElement('button');
+                navBtn.id = `nav-btn-p1-${q.id}`;
+                navBtn.className = 'nav-btn';
+                navBtn.textContent = q.id;
+                navBtn.onclick = () => scrollToEl(`p1-q-${q.id}`);
+                navP1.appendChild(navBtn);
+            });
+
+            // Render Phần B
+            const p2Container = document.getElementById('part2-container');
+            const navP2 = document.getElementById('nav-part2');
+            p2Container.innerHTML = '';
+            navP2.innerHTML = '';
+
+            part2Questions.forEach((q) => {
+                const qDiv = document.createElement('div');
+                qDiv.id = `p2-q-${q.id}`;
+                qDiv.className = 'question-item';
+
+                const statementsHtml = q.statements.map((st) => `
+                    <div id="row_p2_q_${q.id}_${st.key}" class="statement-row">
+                        <div class="statement-content">
+                            <strong style="color:var(--indigo);margin-right:4px;">${st.key})</strong> ${st.text}
+                            <div id="feedback-p2-${q.id}-${st.key}" class="feedback-text hidden"></div>
+                        </div>
+                        <div class="tf-group">
+                            <label>
+                                <input type="radio" name="p2_q_${q.id}_${st.key}" value="true" class="hidden" onchange="handleP2Select(${q.id}, '${st.key}', true)">
+                                <span class="tf-btn">Đúng</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="p2_q_${q.id}_${st.key}" value="false" class="hidden" onchange="handleP2Select(${q.id}, '${st.key}', false)">
+                                <span class="tf-btn">Sai</span>
+                            </label>
+                        </div>
+                    </div>
+                `).join('');
+
+                qDiv.innerHTML = `
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+                        <span class="q-badge-p2">Câu ${q.id} (Phần B)</span>
+                        <span id="score-badge-p2-${q.id}" class="hidden" style="font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;"></span>
+                    </div>
+                    <div>${q.context}</div>
+                    <div class="statements-list">
+                        ${statementsHtml}
+                    </div>
+                `;
+                p2Container.appendChild(qDiv);
+
+                // Nút điều hướng Phần B
+                const navBtn = document.createElement('button');
+                navBtn.id = `nav-btn-p2-${q.id}`;
+                navBtn.className = 'nav-btn';
+                navBtn.textContent = `Câu ${q.id}`;
+                navBtn.onclick = () => scrollToEl(`p2-q-${q.id}`);
+                navP2.appendChild(navBtn);
+            });
+
+            updateProgressCounts();
+        }
+
+        // Chuyển đổi chế độ làm bài
+        function switchMode(mode) {
+            if (currentMode === mode) return;
+            currentMode = mode;
+
+            const examBtn = document.getElementById('mode-exam-btn');
+            const practiceBtn = document.getElementById('mode-practice-btn');
+            const timerBox = document.getElementById('timer-box');
+
+            if (mode === 'exam') {
+                examBtn.classList.add('active');
+                practiceBtn.classList.remove('active');
+                timerBox.classList.remove('hidden');
+            } else {
+                practiceBtn.classList.add('active');
+                examBtn.classList.remove('active');
+                timerBox.classList.add('hidden');
+            }
+
+            resetQuiz();
+        }
+
+        // Xử lý chọn đáp án Phần A
+        function handleP1Select(qId, selectedIdx) {
+            if (isSubmitted) return;
+            const q = part1Questions.find(item => item.id === qId);
+            const navBtn = document.getElementById(`nav-btn-p1-${qId}`);
+            updateProgressCounts();
+
+            if (currentMode === 'practice') {
+                document.querySelectorAll(`input[name="p1_q_${qId}"]`).forEach(inp => inp.disabled = true);
+                const correctLabel = document.getElementById(`label_p1_q_${qId}_opt_${q.answer}`);
+                const feedback = document.getElementById(`feedback-p1-${qId}`);
+                correctLabel.classList.add('correct-ans');
+                feedback.classList.remove('hidden');
+
+                const ansLetter = ['A', 'B', 'C', 'D'][q.answer];
+                if (selectedIdx === q.answer) {
+                    navBtn.className = 'nav-btn nav-correct';
+                    feedback.innerHTML = `<span class="text-ok">✓ Chính xác! (Đáp án: ${ansLetter})</span>`;
+                } else {
+                    const wrongLabel = document.getElementById(`label_p1_q_${qId}_opt_${selectedIdx}`);
+                    wrongLabel.classList.add('wrong-ans');
+                    navBtn.className = 'nav-btn nav-wrong';
+                    feedback.innerHTML = `<span class="text-err">✗ Chưa đúng. Đáp án đúng là ${ansLetter}.</span>`;
+                }
+            } else {
+                navBtn.classList.add('done-p1');
+            }
+        }
+
+        // Xử lý chọn đáp án Phần B
+        function handleP2Select(qId, stKey, selectedVal) {
+            if (isSubmitted) return;
+            const q = part2Questions.find(item => item.id === qId);
+            const st = q.statements.find(s => s.key === stKey);
+            updateProgressCounts();
+
+            if (currentMode === 'practice') {
+                document.querySelectorAll(`input[name="p2_q_${qId}_${stKey}"]`).forEach(inp => inp.disabled = true);
+                const row = document.getElementById(`row_p2_q_${qId}_${stKey}`);
+                const feedback = document.getElementById(`feedback-p2-${qId}-${stKey}`);
+                feedback.classList.remove('hidden');
+
+                const ansText = st.answer ? 'Đúng' : 'Sai';
+                if (selectedVal === st.answer) {
+                    row.classList.add('row-correct');
+                    feedback.innerHTML = `<span class="text-ok">✓ Chính xác! (Đáp án: ${ansText})</span>`;
+                } else {
+                    row.classList.add('row-wrong');
+                    feedback.innerHTML = `<span class="text-err">✗ Sai rồi. Đáp án đúng: ${ansText}</span>`;
+                }
+
+                // Cập nhật màu nút điều hướng Phần B
+                const btn = document.getElementById(`nav-btn-p2-${qId}`);
+                let answeredCount = 0;
+                let correctCount = 0;
+                q.statements.forEach(s => {
+                    const checked = document.querySelector(`input[name="p2_q_${qId}_${s.key}"]:checked`);
+                    if (checked) {
+                        answeredCount++;
+                        if ((checked.value === 'true') === s.answer) correctCount++;
+                    }
+                });
+                btn.classList.remove('partial-p2', 'done-p2', 'nav-correct', 'nav-partial', 'nav-wrong');
+                if (answeredCount === 4) {
+                    if (correctCount === 4) btn.classList.add('nav-correct');
+                    else if (correctCount > 0) btn.classList.add('nav-partial');
+                    else btn.classList.add('nav-wrong');
+                } else if (answeredCount > 0) {
+                    btn.classList.add('partial-p2');
+                }
+            } else {
+                const keys = ['a', 'b', 'c', 'd'];
+                let answeredCount = 0;
+                keys.forEach(k => {
+                    if (document.querySelector(`input[name="p2_q_${qId}_${k}"]:checked`)) {
+                        answeredCount++;
+                    }
+                });
+                const btn = document.getElementById(`nav-btn-p2-${qId}`);
+                btn.classList.remove('partial-p2', 'done-p2');
+                if (answeredCount === 4) {
+                    btn.classList.add('done-p2');
+                } else if (answeredCount > 0) {
+                    btn.classList.add('partial-p2');
+                }
+            }
+        }
+
+        // Cập nhật tiến độ làm bài trên sidebar
+        function updateProgressCounts() {
+            let p1Done = 0;
+            part1Questions.forEach(q => {
+                if (document.querySelector(`input[name="p1_q_${q.id}"]:checked`)) p1Done++;
+            });
+            document.getElementById('p1-progress').textContent = `${p1Done}/50`;
+
+            let p2StatementsDone = 0;
+            let p2QuestionsCompleted = 0;
+            part2Questions.forEach(q => {
+                let stCount = 0;
+                ['a', 'b', 'c', 'd'].forEach(k => {
+                    if (document.querySelector(`input[name="p2_q_${q.id}_${k}"]:checked`)) {
+                        p2StatementsDone++;
+                        stCount++;
+                    }
+                });
+                if (stCount === 4) p2QuestionsCompleted++;
+            });
+            document.getElementById('p2-progress').textContent = `${p2StatementsDone}/24 ý`;
+            document.getElementById('total-progress').textContent = `Đã làm: ${p1Done + p2QuestionsCompleted}/56`;
+        }
+
+        // Cuộn mượt tới phần tử
+        function scrollToEl(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                const y = el.getBoundingClientRect().top + window.scrollY - 88;
+                window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+        }
+
+        // Đồng hồ đếm ngược
+        function startTimer() {
+            clearInterval(timerInterval);
+            if (currentMode !== 'exam') return;
+            timerInterval = setInterval(() => {
+                if (isPaused || isSubmitted) return;
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    submitQuiz();
+                    return;
+                }
+                timeLeft--;
+                const mins = Math.floor(timeLeft / 60).toString().padStart(2, '0');
+                const secs = (timeLeft % 60).toString().padStart(2, '0');
+                document.getElementById('timer').textContent = `${mins}:${secs}`;
+                if (timeLeft < 300) {
+                    document.getElementById('timer-box').classList.add('urgent');
+                }
+            }, 1000);
+        }
+
+        function togglePause() {
+            if (isSubmitted) return;
+            isPaused = !isPaused;
+            document.getElementById('icon-pause').classList.toggle('hidden', isPaused);
+            document.getElementById('icon-play').classList.toggle('hidden', !isPaused);
+        }
+
+        // Modal xác nhận tùy chỉnh (không dùng alert/confirm trình duyệt)
+        function showModal(title, msg, confirmText, onConfirm) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-message').textContent = msg;
+            const confirmBtn = document.getElementById('modal-confirm');
+            confirmBtn.textContent = confirmText;
+            confirmBtn.onclick = () => {
+                closeModal();
+                onConfirm();
+            };
+            document.getElementById('custom-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('custom-modal').classList.add('hidden');
+        }
+
+        function confirmSubmit() {
+            if (isSubmitted) return;
+            let unansweredP1 = 0;
+            part1Questions.forEach(q => {
+                if (!document.querySelector(`input[name="p1_q_${q.id}"]:checked`)) unansweredP1++;
+            });
+            let incompleteP2 = 0;
+            part2Questions.forEach(q => {
+                let count = 0;
+                ['a', 'b', 'c', 'd'].forEach(k => {
+                    if (document.querySelector(`input[name="p2_q_${q.id}_${k}"]:checked`)) count++;
+                });
+                if (count < 4) incompleteP2++;
+            });
+
+            const totalUnfinished = unansweredP1 + incompleteP2;
+            const msg = totalUnfinished > 0
+                ? `Bạn vẫn còn ${totalUnfinished} câu chưa hoàn thành (${unansweredP1} câu Phần A và ${incompleteP2} câu Phần B). Bạn có chắc chắn muốn nộp bài ngay bây giờ không?`
+                : 'Bạn đã hoàn thành toàn bộ 56 câu hỏi. Xác nhận nộp bài để xem kết quả chấm điểm chi tiết?';
+
+            showModal(
+                'Xác nhận nộp bài',
+                msg,
+                'Nộp bài ngay',
+                submitQuiz
+            );
+        }
+
+        function confirmReset() {
+            showModal(
+                'Làm lại bài ôn tập',
+                'Toàn bộ đáp án bạn đã chọn sẽ được xóa và thời gian sẽ đặt lại từ đầu. Bạn có đồng ý không?',
+                'Làm lại',
+                resetQuiz
+            );
+        }
+
+        // Chấm điểm toàn bài (Thang 10: Phần A = 6.0đ [0.12đ/câu], Phần B = 4.0đ [lũy tiến mỗi câu trên 4.0/6 điểm])
+        function submitQuiz() {
+            if (isSubmitted) return;
+            isSubmitted = true;
+            clearInterval(timerInterval);
+
+            document.querySelectorAll('input[type="radio"]').forEach(inp => inp.disabled = true);
+
+            // 1. Chấm Phần A (50 câu -> 0.12đ/câu = 6.00đ)
+            let p1Correct = 0;
+            part1Questions.forEach(q => {
+                const selected = document.querySelector(`input[name="p1_q_${q.id}"]:checked`);
+                const selectedVal = selected ? parseInt(selected.value) : -1;
+                const correctLabel = document.getElementById(`label_p1_q_${q.id}_opt_${q.answer}`);
+                const navBtn = document.getElementById(`nav-btn-p1-${q.id}`);
+                const feedback = document.getElementById(`feedback-p1-${q.id}`);
+
+                correctLabel.classList.add('correct-ans');
+                feedback.classList.remove('hidden');
+
+                const ansLetter = ['A', 'B', 'C', 'D'][q.answer];
+                if (selectedVal === q.answer) {
+                    p1Correct++;
+                    navBtn.className = 'nav-btn nav-correct';
+                    feedback.innerHTML = `<span class="text-ok">✓ Chính xác (+0,12đ)</span>`;
+                } else {
+                    if (selectedVal !== -1) {
+                        const wrongLabel = document.getElementById(`label_p1_q_${q.id}_opt_${selectedVal}`);
+                        wrongLabel.classList.add('wrong-ans');
+                    }
+                    navBtn.className = 'nav-btn nav-wrong';
+                    feedback.innerHTML = `<span class="text-err">✗ ${selectedVal === -1 ? 'Bỏ trống.' : 'Sai rồi.'} Đáp án đúng là ${ansLetter}.</span>`;
+                }
+            });
+            const p1Points = p1Correct * 0.12;
+
+            // 2. Chấm Phần B (6 câu -> Tổng 4.00đ, tỷ lệ điểm lũy tiến theo quy chế 2026: 10% - 25% - 50% - 100%)
+            let p2RawPoints = 0;
+            let p2TotalCorrectStatements = 0;
+            part2Questions.forEach(q => {
+                let qCorrectCount = 0;
+                q.statements.forEach(st => {
+                    const selected = document.querySelector(`input[name="p2_q_${q.id}_${st.key}"]:checked`);
+                    const row = document.getElementById(`row_p2_q_${q.id}_${st.key}`);
+                    const feedback = document.getElementById(`feedback-p2-${q.id}-${st.key}`);
+                    const userVal = selected ? (selected.value === 'true') : null;
+
+                    row.classList.remove('row-correct', 'row-wrong');
+                    feedback.classList.remove('hidden');
+
+                    const ansText = st.answer ? 'Đúng' : 'Sai';
+                    if (userVal === st.answer) {
+                        qCorrectCount++;
+                        p2TotalCorrectStatements++;
+                        row.classList.add('row-correct');
+                        feedback.innerHTML = `<span class="text-ok">✓ Chính xác (Đáp án: ${ansText})</span>`;
+                    } else {
+                        row.classList.add('row-wrong');
+                        feedback.innerHTML = `<span class="text-err">✗ ${userVal === null ? 'Bỏ trống' : 'Chọn sai'} → Đáp án đúng: ${ansText}</span>`;
+                    }
+                });
+
+                let ratio = 0;
+                if (qCorrectCount === 1) ratio = 0.10;
+                else if (qCorrectCount === 2) ratio = 0.25;
+                else if (qCorrectCount === 3) ratio = 0.50;
+                else if (qCorrectCount === 4) ratio = 1.00;
+
+                const qPoints = ratio * (4.0 / 6);
+                p2RawPoints += qPoints;
+
+                const scoreBadge = document.getElementById(`score-badge-p2-${q.id}`);
+                scoreBadge.classList.remove('hidden');
+                scoreBadge.textContent = `Đúng ${qCorrectCount}/4 ý (+${qPoints.toFixed(2)}đ)`;
+                if (qCorrectCount === 4) {
+                    scoreBadge.style.background = '#dcfce7';
+                    scoreBadge.style.color = '#15803d';
+                } else if (qCorrectCount > 0) {
+                    scoreBadge.style.background = '#fef3c7';
+                    scoreBadge.style.color = '#b45309';
+                } else {
+                    scoreBadge.style.background = '#fee2e2';
+                    scoreBadge.style.color = '#b91c1c';
+                }
+
+                const navBtn = document.getElementById(`nav-btn-p2-${q.id}`);
+                if (qCorrectCount === 4) navBtn.className = 'nav-btn nav-correct';
+                else if (qCorrectCount > 0) navBtn.className = 'nav-btn nav-partial';
+                else navBtn.className = 'nav-btn nav-wrong';
+            });
+
+            const totalScore = Math.min(10, p1Points + p2RawPoints).toFixed(2);
+            const elapsedSeconds = (50 * 60) - timeLeft;
+            const eMins = Math.floor(elapsedSeconds / 60).toString().padStart(2, '0');
+            const eSecs = (elapsedSeconds % 60).toString().padStart(2, '0');
+
+            document.getElementById('total-score').textContent = totalScore;
+            document.getElementById('part1-score').textContent = `${p1Correct}/50 câu (${p1Points.toFixed(2)}đ / 6.00đ)`;
+            document.getElementById('part2-score').textContent = `${p2RawPoints.toFixed(2)}đ / 4.00đ`;
+            document.getElementById('correct-summary').textContent = `${p1Correct}/50 câu • ${p2TotalCorrectStatements}/24 ý`;
+            document.getElementById('time-taken').textContent = currentMode === 'exam' ? `${eMins} phút ${eSecs} giây` : 'Chế độ Luyện tập';
+            
+            document.getElementById('result-banner').classList.remove('hidden');
+
+            document.getElementById('sidebar-score-val').textContent = totalScore;
+            document.getElementById('live-score-pill').classList.remove('hidden');
+            
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span>Đã Nộp Bài</span>`;
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Đặt lại toàn bộ bài thi
+        function resetQuiz() {
+            isSubmitted = false;
+            isPaused = false;
+            timeLeft = 50 * 60;
+            document.getElementById('timer').textContent = '50:00';
+            document.getElementById('timer-box').classList.remove('urgent');
+            document.getElementById('icon-pause').classList.remove('hidden');
+            document.getElementById('icon-play').classList.add('hidden');
+            document.getElementById('result-banner').classList.add('hidden');
+            document.getElementById('live-score-pill').classList.add('hidden');
+            
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = `<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>Nộp bài & Chấm điểm</span>`;
+
+            renderQuiz();
+            startTimer();
+        }
+
+        // Xuất và tải file HTML độc lập về máy để làm Offline
+        function downloadQuiz() {
+            const cloneDoc = document.documentElement.cloneNode(true);
+            
+            const p1 = cloneDoc.querySelector('#part1-container');
+            const p2 = cloneDoc.querySelector('#part2-container');
+            const np1 = cloneDoc.querySelector('#nav-part1');
+            const np2 = cloneDoc.querySelector('#nav-part2');
+            if (p1) p1.innerHTML = '';
+            if (p2) p2.innerHTML = '';
+            if (np1) np1.innerHTML = '';
+            if (np2) np2.innerHTML = '';
+
+            const banner = cloneDoc.querySelector('#result-banner');
+            if (banner) banner.classList.add('hidden');
+
+            const scorePill = cloneDoc.querySelector('#live-score-pill');
+            if (scorePill) scorePill.classList.add('hidden');
+
+            const modal = cloneDoc.querySelector('#custom-modal');
+            if (modal) modal.classList.add('hidden');
+
+            const htmlContent = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'ontap_ck1_lich_su_12_2026_2027.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Khởi chạy ứng dụng khi tải trang
+        window.onload = () => {
+            renderQuiz();
+            startTimer();
+        };
+    </script>
+</body>
+</html>
